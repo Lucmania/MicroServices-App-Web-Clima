@@ -1,0 +1,22 @@
+
+{
+  "name": "websocket-server-rest-client",
+  "version": "1.0.0",
+  "description": "Servidor WebSocket que recibe datos y los envía por POST al webhook",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["websocket", "server", "rest", "client"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

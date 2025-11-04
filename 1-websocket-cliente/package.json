@@ -1,0 +1,23 @@
+
+{
+  "name": "websocket-cliente-temperatura",
+  "version": "1.0.0",
+  "description": "Cliente WebSocket que genera y envía datos de temperatura usando OpenWeather API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node index.js test"
+  },
+  "keywords": ["websocket", "temperatura", "openweather"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
